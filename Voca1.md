@@ -1,0 +1,12 @@
+1. Recognize /ˈrekəɡnaɪz/ (v) : to know who somebody is or what something is when you see or hear them or it, because you have seen or heard them or it before
+Ex: Did you use to work at the supermaket near Vine Street? I think I recognize you.
+
+2. anymore (adv) often used at the end of negative sentences and at the end of questions, to mean ‘any longer’ 
+Ex: She doesn't live here anymore.
+    Why doesn't he speak to me anymore ?
+
+3. energetic /ˌenəˈdʒetɪk/ (adj) tràn đầy năng lượng
+Ex: I want to have a energetic day.
+
+4. playful (adj) full of fun; wanting to play
+Ex: she is a playful people with everyone.
