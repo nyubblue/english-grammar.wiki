@@ -29,5 +29,5 @@ Ex: she is a playful people with everyone.
 
 13. firm (n) /fɜːm/ a business or company
 
-14. 
+14. dairy (n) /ˈderi/ milk, cheese and other milk products
 
