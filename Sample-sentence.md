@@ -11,3 +11,8 @@
 10. Your english is so fluent now. How did you improve so rapidly?
 [ fluent (adj) thông thạo  ]
 11. Please turn down that music. I'm working.
+
+12. Interview: What do you do well that makes you a good fit for this company ?
+    Iterviewee: I always put in 100% effort and I promise to do the same if you give me the job. /ˈefət/
+
+    
