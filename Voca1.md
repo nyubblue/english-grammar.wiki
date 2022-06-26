@@ -10,3 +10,19 @@ Ex: I want to have a energetic day.
 
 4. playful (adj) full of fun; wanting to play
 Ex: she is a playful people with everyone.
+
+5. panic (n) /ˈpænɪk/ hoảng loạn
+
+6. south (n) /saʊθ/ hướng nam
+
+7. tiny and cute (adj) /ˈtaɪni/ and /kjuːt/ : nhỏ bé và dễ thương
+
+8. produce (v) /prəˈdjuːs/ : san xuat , san sinh
+
+9. butter (n) /ˈbʌtə(r)/ bơ
+
+10. take place : diễn ra
+
+11. incredible :(adj) /ɪnˈkredəbl/ đáng kinh ngạc
+
+
