@@ -10,3 +10,4 @@
 9. Our dog died last week. Phillip is so sad that he can't stop crying.
 10. Your english is so fluent now. How did you improve so rapidly?
 [ fluent (adj) thông thạo  ]
+11. Please turn down that music. I'm working.
