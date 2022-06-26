@@ -25,4 +25,9 @@ Ex: she is a playful people with everyone.
 
 11. incredible :(adj) /ɪnˈkredəbl/ đáng kinh ngạc
 
+12. specialize (v) /ˈspeʃəlaɪz/ chuyên môn hóa
+
+13. firm (n) /fɜːm/ a business or company
+
+14. 
 
