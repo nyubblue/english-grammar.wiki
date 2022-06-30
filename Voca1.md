@@ -35,3 +35,4 @@ Ex: she is a playful people with everyone.
 
 16. Coming up : sắp diễn ra 
 
+17. Tackle /ˈtækl/ tackle something to make a determined effort to deal with a difficult problem or situation
