@@ -31,3 +31,4 @@ Ex: she is a playful people with everyone.
 
 14. dairy (n) /ˈderi/ milk, cheese and other milk products
 
+15. Capstone (n) the best and final thing that somebody achieves, through of as making career or life complete
