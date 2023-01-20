@@ -1,0 +1,1 @@
+colleague : /ˈkɑːliːɡ/ đồng nghiệp.
