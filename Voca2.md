@@ -1,1 +1,3 @@
 colleague : /ˈkɑːliːɡ/ đồng nghiệp.
+Peer review là một hình thức kiểm tra, rà soát lại hoặc đánh giá một công việc của những người có trình độ tương đương nhau trong cùng một lĩnh ...
+coming up: sắp diễn ra 
