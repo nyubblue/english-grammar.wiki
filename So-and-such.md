@@ -16,4 +16,4 @@ Ex: The weather is so beautiful that I’m going to have a picnic.
 It’s such a rainy day that I’m going to stay inside.
 
 Such as : dùng để giới thiệu các ví dụ
-Wild flowers such as primoses are becoming rate.
+Ex: Wild flowers such as primoses are becoming rate.
